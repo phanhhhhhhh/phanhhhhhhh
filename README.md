@@ -13,7 +13,7 @@
 
 ```yaml
 name:        Nguyen Phan Anh
-role:        Junior Software Engineer (Undergraduate)
+role:        Software Engineer @ FPT Software (Da Nang) · FPT University student
 school:      FPT University, Da Nang
 location:    Da Nang, Vietnam 🇻🇳
 focus:       Full-stack development — Java backend & React frontend
@@ -114,7 +114,7 @@ fun_fact:    F1 fan — that's why F1-Pitwall exists 🏎️
     </td>
     <td width="50%" valign="top">
       <h3>🧓 &nbsp;CareNest</h3>
-      <p>Elderly-care family app I lead as team lead: separate family and elderly roles, SOS with GPS location, daily family check-ins, Premium via VietQR. Expo mobile app with a Java backend on a VPS, schema changes through Flyway migrations.</p>
+      <p>Elderly-care family app I lead as team lead: separate family and elderly roles, SOS with GPS location, daily family check-ins, and a Premium plan. Expo mobile app with a Java backend on a VPS, schema changes through Flyway migrations.</p>
       <p>
         <img src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white" />
